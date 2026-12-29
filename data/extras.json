@@ -1,0 +1,5 @@
+{
+  "_help": "Optional content. Prices: {\"Haircut & Hair Styling (Women)\": 300}. Photos: [{\"file\": \"salon-1.jpg\", \"alt\": \"What the photo shows\"}] with files placed in public/assets/photos/. Run build.py afterwards.",
+  "prices": {},
+  "photos": []
+}

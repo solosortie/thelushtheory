@@ -1,0 +1,181 @@
+{
+ "women": [
+  {
+   "name": "Hair care and styling",
+   "items": [
+    "Haircut & Hair Styling",
+    "Hair Wash & Blow Dry",
+    "Hair Spa & Deep Conditioning",
+    "Hair Smoothening",
+    "Hair Keratin Treatment",
+    "Hair Botox Treatment",
+    "Hair Rebonding",
+    "Hair Straightening & Curls",
+    "Hair Colouring & Global Colour",
+    "Highlights, Balayage & Ombre",
+    "Root Touch-up",
+    "Hair Extensions"
+   ]
+  },
+  {
+   "name": "Skin care and facials",
+   "items": [
+    "Regular Facial",
+    "HydraFacial",
+    "Korean Glass Skin Facial",
+    "24K Gold Facial",
+    "Diamond Facial",
+    "O3+ Facial",
+    "Anti-Ageing Facial",
+    "Bridal & Party Facial",
+    "Clean-up & De-tan",
+    "Skin Polishing",
+    "Chemical Peel",
+    "Acne & Pigmentation Care"
+   ]
+  },
+  {
+   "name": "Beauty and grooming",
+   "items": [
+    "Eyebrow & Upper Lip Threading",
+    "Full Face Threading",
+    "Waxing, Normal & Rica",
+    "Full Body Waxing",
+    "Manicure & Pedicure",
+    "Nail Extensions",
+    "Nail Art & Gel Polish",
+    "Eyelash Extensions",
+    "Eyebrow Tinting",
+    "Hair Spa & Scalp Care"
+   ]
+  },
+  {
+   "name": "Bridal and makeup",
+   "items": [
+    "Bridal Makeup",
+    "Engagement Makeup",
+    "Reception Makeup",
+    "Party Makeup",
+    "HD & Airbrush Makeup",
+    "Hairstyling",
+    "Saree Draping",
+    "Pre-Bridal Packages"
+   ]
+  }
+ ],
+ "men": [
+  {
+   "name": "Hair services",
+   "items": [
+    "Stylish Haircuts",
+    "Hair Wash & Styling",
+    "Hair Spa",
+    "Hair Colour & Global Colour",
+    "Hair Highlights",
+    "Hair Smoothening",
+    "Hair Keratin Treatment",
+    "Hair Straightening",
+    "Hair & Scalp Treatments"
+   ]
+  },
+  {
+   "name": "Beard and grooming",
+   "items": [
+    "Beard Styling & Trimming",
+    "Beard Shaping",
+    "Clean Shave",
+    "Premium Shaving",
+    "Hair & Beard Colour",
+    "Head Massage",
+    "Manicure & Pedicure",
+    "Full Body Waxing"
+   ]
+  },
+  {
+   "name": "Skin care",
+   "items": [
+    "HydraFacial",
+    "Deep Cleansing Facial",
+    "Charcoal Facial",
+    "Gold Facial",
+    "Anti-Tan Facial",
+    "Acne Care Facial",
+    "De-Tan Treatment",
+    "Anti-Ageing Facial",
+    "Face Cleanup",
+    "Skin Polishing"
+   ]
+  }
+ ],
+ "laser": [
+  {
+   "name": "Women",
+   "items": [
+    "Full Face",
+    "Upper Lip & Chin",
+    "Underarms",
+    "Full Arms",
+    "Half Arms",
+    "Full Legs",
+    "Half Legs",
+    "Bikini Line",
+    "Brazilian Area",
+    "Full Body"
+   ]
+  },
+  {
+   "name": "Men",
+   "items": [
+    "Beard Line",
+    "Neck",
+    "Chest",
+    "Back",
+    "Shoulders",
+    "Arms",
+    "Legs",
+    "Underarms",
+    "Full Body"
+   ]
+  }
+ ],
+ "aesthetics": [
+  {
+   "name": "",
+   "items": [
+    "HydraFacial & Advanced HydraFacial",
+    "Carbon Laser Facial",
+    "Laser Skin Rejuvenation",
+    "Laser Hair Reduction",
+    "Q-Switched Laser Treatments",
+    "Skin Brightening Treatments",
+    "Pigmentation & Dark Spot Care",
+    "Acne & Acne Scar Treatments",
+    "Chemical Peels",
+    "Medi-Facial",
+    "Microdermabrasion",
+    "Dermaplaning",
+    "Microneedling",
+    "Skin Tightening Treatments",
+    "Anti-Ageing Skin Treatments",
+    "Under-Eye Rejuvenation",
+    "LED Light Therapy",
+    "Lip Pigmentation Care"
+   ]
+  }
+ ],
+ "packages": [
+  {
+   "name": "",
+   "items": [
+    "Bridal Beauty Packages",
+    "Groom Packages",
+    "Pre-Bridal & Pre-Groom Packages",
+    "Couple Packages",
+    "Monthly Beauty Membership",
+    "Hair & Skin Care Packages",
+    "Laser Hair Reduction Packages",
+    "Festive & Party Packages"
+   ]
+  }
+ ]
+}

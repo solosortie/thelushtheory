@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://thelushtheory.netlify.app/sitemap.xml
